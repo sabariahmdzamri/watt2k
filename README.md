@@ -60,11 +60,13 @@ watt2k is an Android mobile application developed to estimate monthly electricit
 
 ## Application Screenshots
 
-- Calculator
-- Bill History
-- Bill Details
-- Edit Bill
-- About
+| Calculator | Bill History | Bill Details |
+|---|---|---|
+| ![Calculator](calculator.png) | ![History](history.png) | ![Details](details.png) |
+
+| Edit Bill | About |
+|---|---|
+| ![Edit](edit.png) | ![About](about.png) |
 
 ## Academic Information
 
