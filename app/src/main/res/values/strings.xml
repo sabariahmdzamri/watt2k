@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Application branding -->
+    <string name="app_name">watt2k</string>
+    <string name="tagline">Power up. Spend smart.</string>
+
+    <!-- Page titles -->
+    <string name="title_calculator">Bill Calculator</string>
+    <string name="title_history">Bill History</string>
+    <string name="title_details">Bill Details</string>
+    <string name="title_edit">Edit Bill</string>
+    <string name="title_about">About watt2k</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_history">History</string>
+    <string name="nav_about">About</string>
+
+    <!-- Input labels -->
+    <string name="label_month">Billing Month</string>
+    <string name="label_usage">Electricity Usage (kWh)</string>
+    <string name="label_rebate">Rebate (%)</string>
+    <string name="hint_usage">Enter electricity usage</string>
+    <string name="select_month">Select month</string>
+    <string name="default_rebate">0%</string>
+
+    <!-- Output labels -->
+    <string name="label_total">Total Charges</string>
+    <string name="label_final">Final Cost</string>
+    <string name="label_after_rebate">After rebate</string>
+    <string name="default_amount">RM 0.00</string>
+
+    <!-- Buttons -->
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_save">Save Bill</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_update">Update Bill</string>
+    <string name="btn_previous">Previous</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Helpful notices -->
+    <string name="notice_usage">Enter between 1 and 1000 kWh.</string>
+    <string name="notice_rebate">Adjust the slider from 0% to 5%.</string>
+    <string name="notice_estimate">This is an estimated electricity bill.</string>
+    <string name="notice_history">Select a bill to view its details.</string>
+    <string name="notice_empty">No bills saved yet.</string>
+    <string name="notice_calculate">Enter your billing information to calculate the estimated cost.</string>
+
+    <!-- Error messages -->
+    <string name="error_month">Please select a billing month.</string>
+    <string name="error_empty_usage">Please enter electricity usage.</string>
+    <string name="error_invalid_usage">Enter a valid number.</string>
+    <string name="error_usage_range">Electricity usage must be between 1 and 1000 kWh.</string>
+    <string name="error_calculate">Please calculate the bill before saving.</string>
+    <string name="error_save">Unable to save bill. Please try again.</string>
+    <string name="error_update">Unable to update bill.</string>
+    <string name="error_delete">Unable to delete bill.</string>
+
+    <!-- Success messages -->
+    <string name="success_save">Bill saved successfully.</string>
+    <string name="success_update">Bill updated successfully.</string>
+    <string name="success_delete">Bill deleted successfully.</string>
+
+    <!-- Delete confirmation -->
+    <string name="delete_title">Delete Bill?</string>
+    <string name="delete_message">Are you sure you want to delete this bill? This action cannot be undone.</string>
+
+    <!-- About page -->
+    <string name="about_description">watt2k is a mobile application designed to estimate monthly electricity bills based on electricity usage and rebate percentage.</string>
+    <string name="about_developer">Developer Information</string>
+    <string name="about_instructions">How to Use</string>
+    <string name="about_website">Application Website</string>
+    <string name="about_course">ICT602 - Mobile Technology and Development</string>
+    <string name="about_copyright">Copyright © 2026 watt2k. All rights reserved.</string>
+
+    <!-- Application instructions -->
+    <string name="instruction_1">1. Select your billing month.</string>
+    <string name="instruction_2">2. Enter electricity usage between 1 and 1000 kWh.</string>
+    <string name="instruction_3">3. Adjust the rebate slider from 0% to 5%.</string>
+    <string name="instruction_4">4. Tap Calculate to view your estimated bill.</string>
+    <string name="instruction_5">5. Tap Save Bill to store the calculation.</string>
+    <string name="instruction_6">6. Open History to view, edit or delete saved bills.</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="desc_logo">watt2k application logo</string>
+    <string name="desc_profile">Developer profile picture</string>
+
+    <!-- Billing month dropdown -->
+    <string-array name="billing_months">
+        <item>Select month</item>
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+    <string name="calculator_description">Estimate your monthly electricity bill.</string>
+    <string name="rebate_min">0%</string>
+    <string name="rebate_max">5%</string>
+    <string name="history_description">View and manage your saved electricity bills.</string>
+    <string name="history_column_month">BILLING MONTH</string>
+    <string name="history_column_cost">FINAL COST</string>
+    <string name="history_empty_title">No bills saved yet</string>
+    <string name="history_empty_description">Calculate and save your first electricity bill to view it here.</string>
+    <string name="details_description">View your saved electricity bill.</string>
+    <string name="default_units">0 kWh</string>
+    <string name="units_format">%1$d kWh</string>
+    <string name="rebate_format">%1$d%%</string>
+    <string name="edit_description">Update your saved electricity bill.</string>
+    <string name="notice_edit">Calculate again after changing bill information.</string>
+    <string name="notice_unsaved">Your changes have not been saved.</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_message">Your unsaved changes will be lost.</string>
+    <string name="btn_discard">Discard</string>
+    <string name="btn_continue_editing">Continue Editing</string>
+
+</resources>

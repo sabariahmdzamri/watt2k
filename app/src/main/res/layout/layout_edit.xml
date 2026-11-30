@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/editScrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:id="@+id/editContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <!-- Previous button -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnEditPrevious"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:backgroundTint="@null"
+            android:drawableStart="@drawable/ic_previous"
+            android:drawablePadding="6dp"
+            android:drawableTint="@color/accent"
+            android:gravity="center_vertical"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="12dp"
+            android:text="@string/btn_previous"
+            android:textAllCaps="false"
+            android:textColor="@color/accent"
+            android:textSize="13sp" />
+
+        <!-- Page title -->
+        <TextView
+            android:id="@+id/txtEditTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_edit"
+            android:textColor="@color/text_primary"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- Page description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/edit_description"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <!-- Billing month label -->
+        <TextView
+            android:id="@+id/lblEditMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:labelFor="@id/spinnerEditMonth"
+            android:text="@string/label_month"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Billing month Spinner -->
+        <Spinner
+            android:id="@+id/spinnerEditMonth"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_spinner"
+            android:entries="@array/billing_months"
+            android:spinnerMode="dropdown"
+            android:padding="0dp" />
+
+        <!-- Electricity usage label -->
+        <TextView
+            android:id="@+id/lblEditUsage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:labelFor="@id/edtEditUsage"
+            android:text="@string/label_usage"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Electricity usage input -->
+        <EditText
+            android:id="@+id/edtEditUsage"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_input"
+            android:hint="@string/hint_usage"
+            android:inputType="number"
+            android:maxLength="4"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:singleLine="true"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_hint"
+            android:textSize="15sp"
+            tools:text="350" />
+
+        <!-- Usage instruction -->
+        <TextView
+            android:id="@+id/txtEditUsageNotice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/notice_usage"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp" />
+
+        <!-- Rebate label and value -->
+        <LinearLayout
+            android:id="@+id/editRebateHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/lblEditRebate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:labelFor="@id/seekBarEditRebate"
+                android:text="@string/label_rebate"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtEditRebateValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_rebate_badge"
+                android:gravity="center"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="@string/default_rebate"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="4%" />
+
+        </LinearLayout>
+
+        <!-- Rebate slider -->
+        <SeekBar
+            android:id="@+id/seekBarEditRebate"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="2dp"
+            android:max="5"
+            android:progress="0"
+            android:splitTrack="false"
+            android:progressDrawable="@drawable/bg_rebate_track"
+            android:minHeight="6dp"
+            android:maxHeight="6dp"
+            android:progressTint="@color/accent"
+            android:progressBackgroundTint="@color/primary_light"
+            android:thumbTint="@color/primary"
+            android:tickMark="@drawable/rebate_stick"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp" />
+
+        <!-- Rebate minimum and maximum labels -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/rebate_min"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/rebate_max"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+        <!-- Rebate instruction -->
+        <TextView
+            android:id="@+id/txtEditRebateNotice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/notice_rebate"
+            android:textColor="@color/text_secondary"
+            android:textSize="11sp" />
+
+        <!-- Calculation result card -->
+        <LinearLayout
+            android:id="@+id/editResultCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_result_card"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Total charges -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/label_total"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/txtEditTotalCharges"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/default_amount"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    tools:text="RM 102.80" />
+
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"
+                android:background="@color/border" />
+
+            <!-- Final cost label -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_final"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+
+            <!-- Final cost amount -->
+            <TextView
+                android:id="@+id/txtEditFinalCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/default_amount"
+                android:textColor="@color/text_primary"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                tools:text="RM 98.69" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_after_rebate"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+        <!-- Calculate button -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnEditCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_button_primary"
+            android:backgroundTint="@null"
+            android:text="@string/btn_calculate"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Cancel and Update buttons -->
+        <LinearLayout
+            android:id="@+id/editActionButtons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <!-- Cancel button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnEditCancel"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/bg_button_outline"
+                android:backgroundTint="@null"
+                android:text="@string/btn_cancel"
+                android:textAllCaps="false"
+                android:textColor="@color/accent"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Update Bill button -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnUpdateBill"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:background="@drawable/bg_button_secondary"
+                android:backgroundTint="@null"
+                android:drawableStart="@drawable/ic_save"
+                android:drawablePadding="6dp"
+                android:drawableTint="@color/primary"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:enabled="false"
+                android:alpha="0.5"
+                android:text="@string/btn_update"
+                android:textAllCaps="false"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:enabled="true"
+                tools:alpha="1.0" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

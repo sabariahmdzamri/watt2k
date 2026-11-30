@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Basic colours -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- watt2k brand colours -->
+    <color name="primary">#29243E</color>
+    <color name="primary_light">#DCD3FA</color>
+    <color name="accent">#71609F</color>
+    <color name="silver">#E1E4ED</color>
+    <color name="ice_blue">#C9E8FF</color>
+
+    <!-- Background and surfaces -->
+    <color name="background">#F8F9FC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="result_background">#E9E5F7</color>
+    <color name="border">#C7C7D4</color>
+
+    <!-- Text colours -->
+    <color name="text_primary">#29243E</color>
+    <color name="text_secondary">#625E70</color>
+    <color name="text_hint">#777480</color>
+
+    <!-- Navigation colours -->
+    <color name="nav_selected">#DCD3FA</color>
+    <color name="nav_unselected">#625E70</color>
+
+    <!-- System feedback colours -->
+    <color name="error">#B3261E</color>
+    <color name="success">#287D46</color>
+    <color name="error_background">#FCE8E6</color>
+
+</resources>
