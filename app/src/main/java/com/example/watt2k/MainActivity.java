@@ -1643,14 +1643,14 @@ public class MainActivity extends AppCompatActivity {
     // Update selected navigation item
     private void updateNavigation(int selectedPage) {
 
-        // Hide watt2k title bar on About page only
-        boolean isAboutPage = selectedPage == PAGE_ABOUT;
+        // Display branding only on Calculator
+        boolean showHeader = selectedPage == PAGE_CALCULATOR;
 
         titleBar.setVisibility(
-                isAboutPage ? View.GONE : View.VISIBLE);
+                showHeader ? View.VISIBLE : View.GONE);
 
         titleBarDivider.setVisibility(
-                isAboutPage ? View.GONE : View.VISIBLE);
+                showHeader ? View.VISIBLE : View.GONE);
 
         // Update bottom navigation styles
         setNavStyle(
